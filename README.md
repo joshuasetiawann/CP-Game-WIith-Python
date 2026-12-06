@@ -1,6 +1,16 @@
-# CP Games — Python Game Collection
+<div align="center">
+
+# 🎮 CP Games — Python Game Collection
 
 **Explore classic game mechanics through small Python games.**
+
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat&logo=python&logoColor=white)
+![Pygame Games](https://img.shields.io/badge/Pygame-Games-3D8C40?style=flat)
+![Platform Desktop](https://img.shields.io/badge/Platform-Desktop-5B5FC7?style=flat)
+
+</div>
+
+---
 
 This repository contains a copy of the **CPGames / Games** project by **Zhenchao Jin (CharlesPikachu)**. It is kept here for learning and experimentation; the original game collection, code, and attribution belong to that upstream project.
 
